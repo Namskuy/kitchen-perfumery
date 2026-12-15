@@ -40,3 +40,11 @@ labelled), 3 weighability (min 0.6g vs 0.10–0.25g), 5 (patch test is
 final line). Loses criterion 4 depth (winner: dissolving temp, 7/14/21d
 checkpoints, hourly wear timeline). Revision applied: wear instruction
 added within gate (790 chars).
+
+## Revision (parent, after Builder v1/v2 execution-risk stops)
+Builders v1 (kitchen-perfumery/bot, anchor cc07053) and v2 (this repo,
+anchor 05f1ed7) both stopped after init on execution-risk notices;
+parent completed the build in this v2 repo under Dani's standing
+autonomous-submit order (precedent: one-formula-same-face this morning).
+Recipe revised 796→790 chars: wear instruction added (criterion 4),
+trial line shortened; math unchanged; patch-test line still final.
